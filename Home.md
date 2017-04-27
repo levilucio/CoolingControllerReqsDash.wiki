@@ -8,8 +8,8 @@
 
 3. Clone this repository locally:
 
-`git clone https://github.com/levilucio/CoolingControllerReqsDash.git`
+    `git clone https://github.com/levilucio/CoolingControllerReqsDash.git`
 
 4. Start MPS and open the _org.iets3.opensource_ project at:
 
-`your_repo_root/code/languages`
+    `your_repo_root/code/languages`
