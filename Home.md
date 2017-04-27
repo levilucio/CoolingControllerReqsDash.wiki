@@ -1,4 +1,4 @@
-# Dashboard for EARS-CTRL
+# Dashboard for the Cooling Controller Requirements Framework
 
 ## Install instructions
 
